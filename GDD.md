@@ -28,7 +28,7 @@ There are no levels. The game gets progressively faster as your score gets highe
 
 * Tap to jump
 
-Classes/CCBs
+### Classes/CCBs
 
 * Main Scene
 * Gameplay
@@ -39,30 +39,30 @@ Classes/CCBs
 
 ## MVP Milestones
 
-Week 1 (7/7 - 7/11/2014)
+### Week 1 (7/7 - 7/11/2014)
 
 * Make the Hoppy Bunny clone work
 * Implement selection of correct and wrong answer
 * Implement playing words off Quizlet
 
-Week 2 (7/14 - 7/18/2014) - finishing a playable build
+### Week 2 (7/14 - 7/18/2014) - finishing a playable build
 
 * make search work
 * make downloads work
 * add screens for search and downloads
 
-Week 3 (7/21 - 7/25/2014)
+### Week 3 (7/21 - 7/25/2014)
 
 * draw sprites
 * add sprites
 
-Week 5 (8/4 - 8/8/2014)
+### Week 5 (8/4 - 8/8/2014)
 
 * add sound~
 * add pause screen~
 * add recap screen~
 
-Week 6 (8/11 - 8/15/2014) - finishing the polish
+### Week 6 (8/11 - 8/15/2014) - finishing the polish
 
 * polish polish polish~
 * add second game mode~
