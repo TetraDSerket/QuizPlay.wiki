@@ -1,81 +1,70 @@
-# Objective
+# Game Design Document
 
-Collect all the bacon in each level. Levels should feature a single puzzle and focus on of reflex based challenges. This rule might be broken in early levels while the controls are being taught.
+## Objective
 
-Gameplay Mechanics
+Search for Quizlet Flashcards and play Flappy Bird with them. Study while having fun and earning points.
 
-The game uses normal platformer physics. A player can move, jump and climb. Enemies are killed by jumping on top of them. The world contains the player, enemies, platforms, and objects (e.g. bacon, keys, gates).
+## Gameplay Mechanics
 
-The player can rewind time (all the way to the start of the level). In early levels rewind can be used to undo mistakes. In later levels the game will introduce objects that are do not rewind. An example of this would be a key at the bottom of a pit the player cannot jump out of. The play jumps down to retrieve the key and then rewinds time -- the key will come back to the top of the pit with the player. This will allow for more variation in level creation.
+Tap to jump. Move your ship onto the correct answers to collect them. -5 points for an incorrect answer, +10 for a correct one. Search for sets from the Search screen, View Downloads from the View Downloads screen. View recaps from Game Over.~
 
-Level Design
+## Level Design
 
-Levels should be focused around a single puzzle that either introduces a new mechanic, tests the players recall of an old mechanic, or combines mechanics to create a more challenging experience.
+There are no levels. The game gets progressively faster as your score gets higher.~
 
-Since the controls rely on swipes and not a joystick like normal platformers, levels should be laid out horizontally. Levels should not force a player to backtrack. It is best to design levels so the player can flow through them without having to repeatedly stop.
+## Technical
 
-Technical
+### Scenes
 
-Scenes
+* Main Menu - tap to start
+* Search for Sets
+* View Downloads
+* Gameplay
+* Game Over
+* Pause~
+* Recap~
 
-Main Menu (needs continue button to avoid level select when possible)
-Level Select
-Gameplay
-Controls/Input
+### Controls/Input
 
-Swipe based controls
-Swipe left/right to move left/right
-Swipe up to jump
-Tap to cancel movement
-When near ladder, swipe up/down to climb
-Tap and hold to rewind time
+* Tap to jump
+
 Classes/CCBs
 
-Scenes
-Main Menu
-Level Select
-Gameplay
-Nodes/Sprites
-Entity (abstract superclass)
-Player
-Enemy
-WorldObject (abstract superclass)
-Bacon
-Keys
-Gates
-MVP Milestones
+* Main Scene
+* Gameplay
+* Hero
+* Obstacle
+* Search Scene
+* Download Scene
+
+## MVP Milestones
 
 Week 1 (7/7 - 7/11/2014)
 
-Implement platformer physics
-Add gravity to all entities/objects
-Entity movement
-Jump
-Climbing
-Resolve player/enemy death
-Control scheme for player
+* Make the Hoppy Bunny clone work
+* Implement selection of correct and wrong answer
+* Implement playing words off Quizlet
+
 Week 2 (7/14 - 7/18/2014) - finishing a playable build
 
-Implement keys and gates
-Rewind implementation -- get started on this ASAP!!
-Start implementing objects immune to rewind
+* make search work
+* make downloads work
+* add screens for search and downloads
+
 Week 3 (7/21 - 7/25/2014)
 
-Finish and polish rewind implementation
-Level design -- playtest often!!
-Save user data -- how many bacon collected in each level
-Week 4 (7/28 - 8/1/2014) - finishing core gameplay
+* draw sprites
+* add sprites
 
-Refine levels -- playtest even more often!!
-Refine control scheme
 Week 5 (8/4 - 8/8/2014)
 
-Level select scene
-Determine what other polish is needed
+* add sound~
+* add pause screen~
+* add recap screen~
+
 Week 6 (8/11 - 8/15/2014) - finishing the polish
 
-Work on rewinding particle effects
-Integrate analytics
-Screenshots
-Write game description for App store
-Play around with Apportable to see if Android release is feasible
+* polish polish polish~
+* add second game mode~
+
+~ -> Not completed yet
